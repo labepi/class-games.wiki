@@ -10,4 +10,4 @@ This wiki has the purpose to assist students on the activities of the Game Desig
   * [artefato](https://github.com/br-adriel/lua-artefato-game): a platform game in love2d;
   * [socialcast](https://github.com/manizio/class-games): an action-adventure game in Godot;
   * [nightmare-of-a-hero](https://github.com/librianjodev/nightmareofahero): a roguelike game for GBA;
-  * [tfd](https://github.com/VictorRyan3612/UE5_The_Frontier_Division): a shooter game in Unreal 5.
+  * [the-frontier-division](https://github.com/VictorRyan3612/TheFrontierDivision): a first person shooter game in Unreal 5.
